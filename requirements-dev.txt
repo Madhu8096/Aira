@@ -1,0 +1,2 @@
+# Root reference to backend development and test dependencies
+-r backend/requirements-dev.txt

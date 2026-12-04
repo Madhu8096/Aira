@@ -1,0 +1,21 @@
+
+# Aira AI exclusions
+.venv/
+**/.venv/
+venv/
+**/venv/
+**/target/
+*.pdb
+models/stt/faster-whisper-base/model.bin
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

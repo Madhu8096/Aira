@@ -1,0 +1,2 @@
+# Root reference to backend production dependencies
+-r backend/requirements.txt

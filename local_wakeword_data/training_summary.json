@@ -1,0 +1,33 @@
+{
+  "candidate_path": "C:\\Users\\Dell\\OneDrive\\Desktop\\AiraAI\\backend\\app\\resources\\models\\experimental\\hey_aira_candidate.onnx",
+  "candidate_sha256": "11a346f899c402bd8fe4429d340e5cf4c42e2e5e2adf49ae592c503118176851",
+  "candidate_size_bytes": 199391,
+  "train_pos_recordings": 14,
+  "train_neg_recordings": 22,
+  "train_pos_windows": 224,
+  "train_neg_windows_sampled": 2713,
+  "hard_negatives_mined": 4,
+  "val_pos_count": 5,
+  "val_neg_count": 7,
+  "val_pos_min": 0.8509,
+  "val_pos_mean": 0.9384,
+  "val_neg_max": 0.8801,
+  "val_neg_mean": 0.1364,
+  "hyperparameters": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "alpha": 1.5,
+    "input_shape": [
+      "batch",
+      16,
+      96
+    ],
+    "output_shape": [
+      "batch",
+      1
+    ],
+    "seed": 42
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "pos/pos_natural_0_4m_1_1796400407892.wav": {
+    "id": "pos_natural_0_4m_1_1796400407892",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_1"
+  },
+  "pos/pos_natural_0_4m_3_1796400419741.wav": {
+    "id": "pos_natural_0_4m_3_1796400419741",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_3"
+  },
+  "pos/pos_natural_0_4m_2_1796400429394.wav": {
+    "id": "pos_natural_0_4m_2_1796400429394",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_2"
+  },
+  "pos/pos_natural_0_4m_4_1796400434422.wav": {
+    "id": "pos_natural_0_4m_4_1796400434422",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_4"
+  },
+  "pos/pos_natural_0_4m_5_1796400437804.wav": {
+    "id": "pos_natural_0_4m_5_1796400437804",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_5"
+  },
+  "pos/pos_natural_0_4m_6_1796400440884.wav": {
+    "id": "pos_natural_0_4m_6_1796400440884",
+    "prompt": "Hey Aira",
+    "condition": "natural_0.4m_6"
+  },
+  "pos/pos_fast_cadence_1_1796400445339.wav": {
+    "id": "pos_fast_cadence_1_1796400445339",
+    "prompt": "Hey Aira",
+    "condition": "fast_cadence_1"
+  },
+  "pos/pos_fast_cadence_2_1796400448400.wav": {
+    "id": "pos_fast_cadence_2_1796400448400",
+    "prompt": "Hey Aira",
+    "condition": "fast_cadence_2"
+  },
+  "pos/pos_fast_cadence_3_1796400451573.wav": {
+    "id": "pos_fast_cadence_3_1796400451573",
+    "prompt": "Hey Aira",
+    "condition": "fast_cadence_3"
+  },
+  "pos/pos_fast_cadence_4_1796400453836.wav": {
+    "id": "pos_fast_cadence_4_1796400453836",
+    "prompt": "Hey Aira",
+    "condition": "fast_cadence_4"
+  },
+  "pos/pos_slow_relaxed_1_1796400457527.wav": {
+    "id": "pos_slow_relaxed_1_1796400457527",
+    "prompt": "Hey Aira",
+    "condition": "slow_relaxed_1"
+  },
+  "pos/pos_slow_relaxed_2_1796400461300.wav": {
+    "id": "pos_slow_relaxed_2_1796400461300",
+    "prompt": "Hey Aira",
+    "condition": "slow_relaxed_2"
+  },
+  "pos/pos_slow_relaxed_3_1796400464523.wav": {
+    "id": "pos_slow_relaxed_3_1796400464523",
+    "prompt": "Hey Aira",
+    "condition": "slow_relaxed_3"
+  },
+  "pos/pos_slow_relaxed_4_1796400468386.wav": {
+    "id": "pos_slow_relaxed_4_1796400468386",
+    "prompt": "Hey Aira",
+    "condition": "slow_relaxed_4"
+  },
+  "pos/pos_soft_volume_1_1796400472066.wav": {
+    "id": "pos_soft_volume_1_1796400472066",
+    "prompt": "Hey Aira",
+    "condition": "soft_volume_1"
+  },
+  "pos/pos_soft_volume_2_1796400474949.wav": {
+    "id": "pos_soft_volume_2_1796400474949",
+    "prompt": "Hey Aira",
+    "condition": "soft_volume_2"
+  },
+  "pos/pos_soft_volume_3_1796400478497.wav": {
+    "id": "pos_soft_volume_3_1796400478497",
+    "prompt": "Hey Aira",
+    "condition": "soft_volume_3"
+  },
+  "pos/pos_loud_emphatic_1_1796400481953.wav": {
+    "id": "pos_loud_emphatic_1_1796400481953",
+    "prompt": "Hey Aira",
+    "condition": "loud_emphatic_1"
+  },
+  "pos/pos_loud_emphatic_2_1796400484450.wav": {
+    "id": "pos_loud_emphatic_2_1796400484450",
+    "prompt": "Hey Aira",
+    "condition": "loud_emphatic_2"
+  },
+  "pos/pos_loud_emphatic_3_1796400487596.wav": {
+    "id": "pos_loud_emphatic_3_1796400487596",
+    "prompt": "Hey Aira",
+    "condition": "loud_emphatic_3"
+  },
+  "pos/pos_distance_0_8m_to_1m_1_1796400492519.wav": {
+    "id": "pos_distance_0_8m_to_1m_1_1796400492519",
+    "prompt": "Hey Aira",
+    "condition": "distance_0.8m_to_1m_1"
+  },
+  "pos/pos_distance_0_8m_to_1m_2_1796400496328.wav": {
+    "id": "pos_distance_0_8m_to_1m_2_1796400496328",
+    "prompt": "Hey Aira",
+    "condition": "distance_0.8m_to_1m_2"
+  },
+  "pos/pos_distance_0_8m_to_1m_3_1796400499832.wav": {
+    "id": "pos_distance_0_8m_to_1m_3_1796400499832",
+    "prompt": "Hey Aira",
+    "condition": "distance_0.8m_to_1m_3"
+  },
+  "pos/pos_distance_0_8m_to_1m_4_1796400504750.wav": {
+    "id": "pos_distance_0_8m_to_1m_4_1796400504750",
+    "prompt": "Hey Aira",
+    "condition": "distance_0.8m_to_1m_4"
+  },
+  "neg_similar/neg_similar_similar_1_1796400509764.wav": {
+    "id": "neg_similar_similar_1_1796400509764",
+    "prompt": "Hey Sara",
+    "condition": "similar_1"
+  },
+  "neg_similar/neg_similar_similar_2_1796400513369.wav": {
+    "id": "neg_similar_similar_2_1796400513369",
+    "prompt": "Hey Sara",
+    "condition": "similar_2"
+  },
+  "neg_similar/neg_similar_similar_3_1796400519663.wav": {
+    "id": "neg_similar_similar_3_1796400519663",
+    "prompt": "Hey Sara",
+    "condition": "similar_3"
+  },
+  "neg_similar/neg_similar_partial_1_1796400525114.wav": {
+    "id": "neg_similar_partial_1_1796400525114",
+    "prompt": "Aira (alone, without Hey)",
+    "condition": "partial_1"
+  },
+  "neg_similar/neg_similar_partial_2_1796400528853.wav": {
+    "id": "neg_similar_partial_2_1796400528853",
+    "prompt": "Aira (alone, without Hey)",
+    "condition": "partial_2"
+  },
+  "neg_similar/neg_similar_similar_other_1_1796400534253.wav": {
+    "id": "neg_similar_similar_other_1_1796400534253",
+    "prompt": "Hey Tara / Area",
+    "condition": "similar_other_1"
+  },
+  "neg_similar/neg_similar_similar_other_2_1796400538597.wav": {
+    "id": "neg_similar_similar_other_2_1796400538597",
+    "prompt": "Hey Tera / Era",
+    "condition": "similar_other_2"
+  },
+  "neg_conv/neg_conv_conv_1_1796400545245.wav": {
+    "id": "neg_conv_conv_1_1796400545245",
+    "prompt": "Speak 3-5s normal conversation: 'What is the weather like today?'",
+    "condition": "conv_1"
+  },
+  "neg_conv/neg_conv_conv_2_1796400554677.wav": {
+    "id": "neg_conv_conv_2_1796400554677",
+    "prompt": "Speak 3-5s normal conversation: 'Can you summarize these notes for me?'",
+    "condition": "conv_2"
+  },
+  "neg_conv/neg_conv_conv_3_1796400560524.wav": {
+    "id": "neg_conv_conv_3_1796400560524",
+    "prompt": "Speak 3-5s normal conversation: 'Please set a reminder for tomorrow morning.'",
+    "condition": "conv_3"
+  },
+  "neg_conv/neg_conv_conv_4_1796400573730.wav": {
+    "id": "neg_conv_conv_4_1796400573730",
+    "prompt": "Speak 3-5s casual speech in natural accent (without Hey Aira)",
+    "condition": "conv_4"
+  },
+  "neg_conv/neg_conv_conv_5_1796400581981.wav": {
+    "id": "neg_conv_conv_5_1796400581981",
+    "prompt": "Speak 3-5s sentence mentioning work or coding (without Hey Aira)",
+    "condition": "conv_5"
+  },
+  "neg_conv/neg_conv_conv_6_1796400590345.wav": {
+    "id": "neg_conv_conv_6_1796400590345",
+    "prompt": "Speak 3-5s sentence with word 'air' or 'area' in context",
+    "condition": "conv_6"
+  },
+  "neg_bg/neg_bg_silence_1_1796400598926.wav": {
+    "id": "neg_bg_silence_1_1796400598926",
+    "prompt": "Stay quiet for 3s (room silence baseline)",
+    "condition": "silence_1"
+  },
+  "neg_bg/neg_bg_ambient_2_1796400605828.wav": {
+    "id": "neg_bg_ambient_2_1796400605828",
+    "prompt": "Stay quiet for 3s (laptop fan / room ambient)",
+    "condition": "ambient_2"
+  },
+  "neg_bg/neg_bg_keyboard_3_1796400616557.wav": {
+    "id": "neg_bg_keyboard_3_1796400616557",
+    "prompt": "Type on keyboard / move mouse for 3s",
+    "condition": "keyboard_3"
+  },
+  "neg_bg/neg_bg_bg_speech_4_1796400627867.wav": {
+    "id": "neg_bg_bg_speech_4_1796400627867",
+    "prompt": "Background ambient noise / distant speech 3-4s",
+    "condition": "bg_speech_4"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400636461.wav": {
+    "id": "neg_bg_ambient_5_1796400636461",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400645058.wav": {
+    "id": "neg_bg_ambient_5_1796400645058",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400655302.wav": {
+    "id": "neg_bg_ambient_5_1796400655302",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400664838.wav": {
+    "id": "neg_bg_ambient_5_1796400664838",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400673790.wav": {
+    "id": "neg_bg_ambient_5_1796400673790",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400682355.wav": {
+    "id": "neg_bg_ambient_5_1796400682355",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400688649.wav": {
+    "id": "neg_bg_ambient_5_1796400688649",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400694016.wav": {
+    "id": "neg_bg_ambient_5_1796400694016",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400698765.wav": {
+    "id": "neg_bg_ambient_5_1796400698765",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_bg/neg_bg_ambient_5_1796400710755.wav": {
+    "id": "neg_bg_ambient_5_1796400710755",
+    "prompt": "Chair movement / ambient room sound 3s",
+    "condition": "ambient_5"
+  },
+  "neg_similar/neg_similar_similar_1_1796400904968.wav": {
+    "id": "neg_similar_similar_1_1796400904968",
+    "prompt": "Hey Sara",
+    "condition": "similar_1"
+  },
+  "neg_similar/neg_similar_similar_2_1796400918018.wav": {
+    "id": "neg_similar_similar_2_1796400918018",
+    "prompt": "Hey Sara",
+    "condition": "similar_2"
+  },
+  "neg_similar/neg_similar_similar_3_1796400926121.wav": {
+    "id": "neg_similar_similar_3_1796400926121",
+    "prompt": "Hey Sara",
+    "condition": "similar_3"
+  },
+  "neg_similar/neg_similar_similar_1_1796400935320.wav": {
+    "id": "neg_similar_similar_1_1796400935320",
+    "prompt": "Hey Mia",
+    "condition": "similar_1"
+  },
+  "neg_similar/neg_similar_similar_3_1796400942836.wav": {
+    "id": "neg_similar_similar_3_1796400942836",
+    "prompt": "Hey Mia",
+    "condition": "similar_3"
+  },
+  "neg_similar/neg_similar_similar_1_1796400949808.wav": {
+    "id": "neg_similar_similar_1_1796400949808",
+    "prompt": "Hey Alexa",
+    "condition": "similar_1"
+  },
+  "neg_similar/neg_similar_partial_1_1796400958428.wav": {
+    "id": "neg_similar_partial_1_1796400958428",
+    "prompt": "Aira (alone, without Hey)",
+    "condition": "partial_1"
+  },
+  "neg_similar/neg_similar_similar_3_1796400966352.wav": {
+    "id": "neg_similar_similar_3_1796400966352",
+    "prompt": "Hey Clara",
+    "condition": "similar_3"
+  },
+  "neg_similar/neg_similar_similar_other_1_1796400976149.wav": {
+    "id": "neg_similar_similar_other_1_1796400976149",
+    "prompt": "Hey Tara / Area",
+    "condition": "similar_other_1"
+  }
+}

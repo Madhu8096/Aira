@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "prompt_length_chars": 72,
+    "prompt_tokens": 42,
+    "completion_tokens": 546,
+    "ttft_ms": 1254.3,
+    "total_time_ms": 73486.2,
+    "tps": 7.43,
+    "rss_mem_mb": 0.0
+  },
+  {
+    "run": 2,
+    "prompt_length_chars": 69,
+    "prompt_tokens": 43,
+    "completion_tokens": 207,
+    "ttft_ms": 965.1,
+    "total_time_ms": 26471.0,
+    "tps": 7.82,
+    "rss_mem_mb": 0.0
+  },
+  {
+    "run": 3,
+    "prompt_length_chars": 66,
+    "prompt_tokens": 44,
+    "completion_tokens": 322,
+    "ttft_ms": 976.9,
+    "total_time_ms": 41458.2,
+    "tps": 7.77,
+    "rss_mem_mb": 0.0
+  }
+]

@@ -1,0 +1,284 @@
+{
+  "candidate_model_path": "C:\\Users\\Dell\\OneDrive\\Desktop\\AiraAI\\backend\\app\\resources\\models\\experimental\\hey_aira_candidate.onnx",
+  "candidate_sha256": "11a346f899c402bd8fe4429d340e5cf4c42e2e5e2adf49ae592c503118176851",
+  "baseline_sha256": "ef8b1db48be9a75de3645e6b1ed9cd606108cef0fb63987442cf70feef4ca8c7",
+  "held_out_clip_count": 12,
+  "held_out_negative_seconds": 28.42,
+  "sample_size_limitation": "Evaluated on 12 held-out human recordings (5 positive, 7 negative totaling 28.4s). Zero false positives on a small held-out set does not prove 0% false positives across arbitrary multi-hour continuous listening.",
+  "candidate_score_distribution": {
+    "positive": {
+      "count": 5,
+      "min": 0.9948,
+      "median": 0.9975,
+      "mean": 0.997,
+      "max": 0.9989
+    },
+    "negative": {
+      "count": 7,
+      "min": 0.0001,
+      "median": 0.009,
+      "mean": 0.0381,
+      "max": 0.1369
+    },
+    "by_category": {
+      "pos": {
+        "count": 5,
+        "min": 0.9948,
+        "median": 0.9975,
+        "mean": 0.997,
+        "max": 0.9989
+      },
+      "neg_similar": {
+        "count": 3,
+        "min": 0.009,
+        "median": 0.0845,
+        "mean": 0.0768,
+        "max": 0.1369
+      },
+      "neg_conv": {
+        "count": 1,
+        "min": 0.0006,
+        "median": 0.0006,
+        "mean": 0.0006,
+        "max": 0.0006
+      },
+      "neg_bg": {
+        "count": 3,
+        "min": 0.0001,
+        "median": 0.0012,
+        "mean": 0.012,
+        "max": 0.0346
+      }
+    }
+  },
+  "threshold_sweep_candidate": [
+    {
+      "threshold": 0.3,
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 1.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.4,
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 1.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 1.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 1.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "tp": 5,
+      "fn": 0,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 1.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    }
+  ],
+  "threshold_sweep_baseline": [
+    {
+      "threshold": 0.3,
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 0.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.4,
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 0.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 0.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 0.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "tp": 0,
+      "fn": 5,
+      "fp": 0,
+      "tn": 7,
+      "tpr_recall": 0.0,
+      "fpr": 0.0,
+      "estimated_false_triggers_per_hour": 0.0
+    }
+  ],
+  "recommended_threshold": 0.5,
+  "recommendation_justification": "Preserves default Balanced threshold 0.50 with 0 held-out false positives and optimal recall.",
+  "missed_positives_at_0_50": [],
+  "false_positives_at_0_50": [],
+  "clips": [
+    {
+      "sample_id": "pos_fast_cadence_1_1796400445339",
+      "category": "pos",
+      "prompt": "Hey Aira",
+      "condition": "fast_cadence_1",
+      "duration_sec": 1.21,
+      "rms": 0.1143,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.998
+    },
+    {
+      "sample_id": "pos_loud_emphatic_2_1796400484450",
+      "category": "pos",
+      "prompt": "Hey Aira",
+      "condition": "loud_emphatic_2",
+      "duration_sec": 1.11,
+      "rms": 0.1089,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.9989
+    },
+    {
+      "sample_id": "pos_natural_0_4m_4_1796400434422",
+      "category": "pos",
+      "prompt": "Hey Aira",
+      "condition": "natural_0.4m_4",
+      "duration_sec": 1.76,
+      "rms": 0.1169,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.9948
+    },
+    {
+      "sample_id": "pos_slow_relaxed_3_1796400464523",
+      "category": "pos",
+      "prompt": "Hey Aira",
+      "condition": "slow_relaxed_3",
+      "duration_sec": 1.67,
+      "rms": 0.0851,
+      "baseline_peak_score": 0.0001,
+      "candidate_peak_score": 0.9958
+    },
+    {
+      "sample_id": "pos_soft_volume_3_1796400478497",
+      "category": "pos",
+      "prompt": "Hey Aira",
+      "condition": "soft_volume_3",
+      "duration_sec": 1.3,
+      "rms": 0.0949,
+      "baseline_peak_score": 0.0539,
+      "candidate_peak_score": 0.9975
+    },
+    {
+      "sample_id": "neg_similar_similar_1_1796400935320",
+      "category": "neg_similar",
+      "prompt": "Hey Mia",
+      "condition": "similar_1",
+      "duration_sec": 2.14,
+      "rms": 0.0782,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.0845
+    },
+    {
+      "sample_id": "neg_similar_similar_3_1796400966352",
+      "category": "neg_similar",
+      "prompt": "Hey Clara",
+      "condition": "similar_3",
+      "duration_sec": 2.23,
+      "rms": 0.0755,
+      "baseline_peak_score": 0.0002,
+      "candidate_peak_score": 0.1369
+    },
+    {
+      "sample_id": "neg_similar_similar_other_1_1796400534253",
+      "category": "neg_similar",
+      "prompt": "Hey Tara / Area",
+      "condition": "similar_other_1",
+      "duration_sec": 2.79,
+      "rms": 0.0689,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.009
+    },
+    {
+      "sample_id": "neg_conv_conv_5_1796400581981",
+      "category": "neg_conv",
+      "prompt": "Speak 3-5s sentence mentioning work or coding (without Hey Aira)",
+      "condition": "conv_5",
+      "duration_sec": 4.92,
+      "rms": 0.0524,
+      "baseline_peak_score": 0.0001,
+      "candidate_peak_score": 0.0006
+    },
+    {
+      "sample_id": "neg_bg_ambient_5_1796400694016",
+      "category": "neg_bg",
+      "prompt": "Chair movement / ambient room sound 3s",
+      "condition": "ambient_5",
+      "duration_sec": 3.16,
+      "rms": 0.0619,
+      "baseline_peak_score": 0.0006,
+      "candidate_peak_score": 0.0346
+    },
+    {
+      "sample_id": "neg_bg_ambient_5_1796400673790",
+      "category": "neg_bg",
+      "prompt": "Chair movement / ambient room sound 3s",
+      "condition": "ambient_5",
+      "duration_sec": 6.78,
+      "rms": 0.0437,
+      "baseline_peak_score": 0.0,
+      "candidate_peak_score": 0.0012
+    },
+    {
+      "sample_id": "neg_bg_silence_1_1796400598926",
+      "category": "neg_bg",
+      "prompt": "Stay quiet for 3s (room silence baseline)",
+      "condition": "silence_1",
+      "duration_sec": 6.41,
+      "rms": 0.0459,
+      "baseline_peak_score": 0.0008,
+      "candidate_peak_score": 0.0001
+    }
+  ]
+}
