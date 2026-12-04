@@ -19,3 +19,12 @@ __pycache__/
 
 # Logs
 *.log
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
